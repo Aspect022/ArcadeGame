@@ -15,8 +15,8 @@ A collection of classic arcade games built using HTML, CSS, and JavaScript. Play
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/arcade-games.git
-cd arcade-games
+git clone https://github.com/Aspect022/ArcadeGame.git
+cd ArcadeGame
 ```
 
 ### 2. Install Dependencies
