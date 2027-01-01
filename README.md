@@ -4,6 +4,8 @@ Snake, Tetris and Breakout on three cabinets you can walk up to in the browser. 
 
 **[Play it here](https://aspect022.github.io/ArcadeGame/)**
 
+[![Watch the demo](docs/cover.webp)](https://github.com/Aspect022/ArcadeGame/releases/tag/demo-video)
+
 ![Three arcade cabinets running Snake, Tetris and Breakout](docs/arcade.png)
 
 ## Controls
